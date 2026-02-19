@@ -35,8 +35,8 @@ function App() {
 
   const getButtonScale = () => {
     if (count < 2) return 1;
-    const newScale = 1 - (count - 2) * 0.03;
-    return Math.max(newScale, 0.1); 
+    const newScale = 1 - (count - 2) * 0.1;
+    return Math.max(newScale, 0.03); 
   };
 
   return (
@@ -49,7 +49,7 @@ function App() {
       {!isSuccess && (
         <div className="button-group">
           <button className="btn yes-btn" onClick={handleYes}>
-            너무 좋지!
+            너무 좋지
           </button>
 
           <button
